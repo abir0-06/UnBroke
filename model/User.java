@@ -9,7 +9,7 @@ public abstract class User implements FileStorable {
     private String username;
     private String password;
 
-    public User(String fullName, String useId, String username, String password) {
+    public User(String fullName, String userId, String username, String password) {
         this.fullName = fullName;
         this.userId = userId;
         this.username = username;
