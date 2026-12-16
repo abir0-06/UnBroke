@@ -22,8 +22,8 @@ public class BudgetManager {
         for (int i = 0; i < data.size(); i++) {
             String line = data.get(i);
             String[] parts = line.split(",", -1);
-            if ((parts.length == 3) && (!(parts[0].trim().equals(userId))
-                    && (parts[1].trim().equals(category)))) {
+            if ((parts.length == 3) && !parts[0].trim().equals(userId)
+                    || !parts[1].trim().equals(category)) {
 
                 updatedData.add(line);
             }
@@ -62,8 +62,8 @@ public class BudgetManager {
         for (int i = 0; i < data.size(); i++) {
             String line = data.get(i);
             String[] parts = line.split(",", -1);
-            if ((parts.length == 3) && (!(parts[0].trim().equals(userId))
-                    && (parts[1].trim().equals(category)))) {
+            if ((parts.length == 3) && !parts[0].trim().equals(userId)
+                    || !parts[1].trim().equals(category)) {
 
                 updatedData.add(line);
             }
